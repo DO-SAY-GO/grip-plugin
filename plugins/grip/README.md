@@ -33,7 +33,7 @@ The plugin is free. Grip itself is paid: browser actions need a key, **$79/yr So
 ## What is in it
 
 - `plugins/grip/.mcp.json`: runs `gripui mcp` over stdio.
-- `plugins/grip/skills/gripui/SKILL.md`: the skill text written by `gripui teach` (6.5.1), unchanged.
+- `plugins/grip/skills/gripui/SKILL.md`: the skill text written by `gripui teach` (6.5.2), unchanged.
 
 The skill file is a copy; `gripui teach` writes the current one for your installed version.
 

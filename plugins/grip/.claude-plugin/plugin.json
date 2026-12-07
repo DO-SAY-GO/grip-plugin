@@ -1,6 +1,6 @@
 {
   "name": "grip",
-  "version": "6.5.1",
+  "version": "6.5.2",
   "description": "Grip (gripui) for Claude Code: registers the gripui MCP server and the Grip skill. Requires the gripui binary and a paid key.",
   "author": {
     "name": "DOSAYGO",

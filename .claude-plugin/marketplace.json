@@ -8,7 +8,7 @@
       "name": "grip",
       "source": "./plugins/grip",
       "description": "Drive your own local Chrome or Firefox from Claude Code with Grip: stable refs, page text and inspectable actions. Needs the gripui binary and a paid key.",
-      "version": "6.5.1",
+      "version": "6.5.2",
       "homepage": "https://gripui.com",
       "category": "development"
     }
