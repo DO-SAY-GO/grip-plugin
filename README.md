@@ -11,7 +11,9 @@ The plugin is free. Grip itself is paid: browser actions need a key, **$79/yr So
 1. Install the `gripui` binary first. The plugin does not install it.
 
    ```sh
-   brew install DO-SAY-GO/tap/gripui
+   brew tap do-say-go/tap
+   brew trust --formula do-say-go/tap/gripui
+   brew install do-say-go/tap/gripui
    ```
    or
    ```sh
