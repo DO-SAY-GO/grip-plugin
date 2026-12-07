@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "grip": {
+      "command": "gripui",
+      "args": ["mcp"]
+    }
+  }
+}

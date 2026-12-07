@@ -1,0 +1,6 @@
+Copyright (c) DOSAYGO. All rights reserved.
+
+The plugin manifests in this repository may be copied and used to install the
+Grip (gripui) integration for Claude Code. The gripui binary and the skill text
+written by `gripui teach` are proprietary to DOSAYGO and are used under the Grip
+license and terms at https://gripui.com/terms and https://gripui.com/eula.

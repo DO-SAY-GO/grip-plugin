@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "dosaygo-grip",
+  "description": "Grip by DOSAYGO: a command-line browser driver for AI agents, as a Claude Code plugin.",
+  "owner": { "name": "DOSAYGO", "url": "https://gripui.com" },
+  "plugins": [
+    {
+      "name": "grip",
+      "source": "./plugins/grip",
+      "description": "Drive your own local Chrome or Firefox from Claude Code with Grip: stable refs, page text and inspectable actions. Needs the gripui binary and a paid key.",
+      "version": "6.5.1",
+      "homepage": "https://gripui.com",
+      "category": "development"
+    }
+  ]
+}

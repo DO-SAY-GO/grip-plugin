@@ -1,0 +1,20 @@
+{
+  "name": "grip",
+  "version": "6.5.1",
+  "description": "Grip (gripui) for Claude Code: registers the gripui MCP server and the Grip skill. Requires the gripui binary and a paid key.",
+  "author": {
+    "name": "DOSAYGO",
+    "url": "https://gripui.com"
+  },
+  "homepage": "https://gripui.com",
+  "repository": "https://github.com/DO-SAY-GO/grip-plugin",
+  "keywords": [
+    "browser",
+    "automation",
+    "mcp",
+    "grip",
+    "gripui"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "license": "SEE LICENSE IN LICENSE"
+}
