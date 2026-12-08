@@ -6,6 +6,8 @@ A Claude Code plugin marketplace with one plugin: **grip**. It registers the `gr
 
 The plugin is free. Grip itself is paid: browser actions need a key, **$79/yr Solo Dev** or **$499/yr Pro Runner**. Without a key the plugin installs but Grip will not act on pages. Prices and a free look at what you get: [gripui.com pricing](https://gripui.com/go/pkg-claude-grip?to=pricing).
 
+This plugin is the gripui MCP server for Claude Code. Learn more: [gripui MCP: a real browser for Claude Code and Codex](https://gripui.com/learn/mcp-real-browser), and [human handoff for agent login, 2FA, and CAPTCHA](https://gripui.com/handoff).
+
 ## Install
 
 1. Install the `gripui` binary first. The plugin does not install it.
