@@ -35,7 +35,7 @@ This plugin is the gripui MCP server for Claude Code. Learn more: [gripui MCP: a
 ## What is in it
 
 - `plugins/grip/.mcp.json`: runs `gripui mcp` over stdio.
-- `plugins/grip/skills/gripui/SKILL.md`: the skill text written by `gripui teach` (6.5.2), unchanged.
+- `plugins/grip/skills/gripui/SKILL.md`: the skill text written by `gripui teach` (6.5.3), unchanged.
 
 The skill file is a copy; `gripui teach` writes the current one for your installed version.
 
