@@ -9,7 +9,7 @@
       "source": "./plugins/grip",
       "description": "Drive your own local Chrome or Firefox from Claude Code with Grip: stable refs, page text and inspectable actions. Needs the gripui binary and a paid key.",
       "version": "6.5.3",
-      "homepage": "https://gripui.com",
+      "homepage": "https://gripui.com/go/pkg-claude-grip?to=pricing",
       "category": "development"
     }
   ]
