@@ -4,7 +4,7 @@ A Claude Code plugin marketplace with one plugin: **grip**. It registers the `gr
 
 ## Cost, up front
 
-The plugin is free. Grip itself is paid: browser actions need a key, **$79/yr Solo Dev** or **$499/yr Pro Runner**. Without a key the plugin installs but Grip will not act on pages. Prices and a free look at what you get: [gripui.com pricing](https://gripui.com/go/pkg-claude-grip?to=pricing).
+The plugin is free. Grip itself is paid: browser actions need a key, **$129/yr Solo Dev** or **$499/yr Pro Runner**. Without a key the plugin installs but Grip will not act on pages. Prices and a free look at what you get: [gripui.com pricing](https://gripui.com/go/pkg-claude-grip?to=pricing).
 
 ## Install
 
