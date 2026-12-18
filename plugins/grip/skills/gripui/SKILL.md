@@ -1,7 +1,7 @@
 ---
 name: gripui-cli
 identifier: dosaygo-gripui-cli
-description: Use the `gripui` CLI (aliases: grip, gu) to browse, search, inspect, and act on live web pages from an agent workflow. Prefer this skill when a task needs browser state, web navigation, stable refs, form/text interaction, page text, or inspectable actions instead of screenshots.
+description: "Use the `gripui` CLI (aliases: grip, gu) to browse, search, inspect, and act on live web pages from an agent workflow. Prefer this skill when a task needs browser state, web navigation, stable refs, form/text interaction, page text, or inspectable actions instead of screenshots."
 ---
 
 # gripui CLI SKILL
